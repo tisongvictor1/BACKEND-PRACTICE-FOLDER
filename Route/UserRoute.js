@@ -1,7 +1,7 @@
 const express = require("express");
 const router = express.Router();
 
-const {register, login, getAllUsers, getUserById, deleteUser, updateUser,  } = require('../controller/UserController.js');
+const {register, login, getAllUsers, getUserById, deleteUser, updateUser,  } = require('../Controller/UserController.js');
 
 router.post("/register" , register);
 router.post("/login" , login ); 
